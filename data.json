@@ -6577,7 +6577,7 @@
   {
    "id": "mxnzihnvml52",
    "title": "2027년도 핸디입니다",
-   "content": "이름\t평균\t최저·최고 제외 평균\t2027 핸디\n김현유\t15.43\t16.20\t14.34\n임동안\t17.57\t17.80\t15.46\n장홍연\t26.86\t26.80\t21.76\n최석문\t27.00\t26.00\t21.20\n양준홍\t29.13\t29.00\t23.30\n오정헌\t45.75\t45.00\t34.50 > 34",
+   "content": "이름\t평균\t최저·최고 제외 평균\t2027 핸디\n김현유\t15.43\t16.20\t14.34\n임동안\t17.57\t17.80\t15.46\n장홍연\t26.86\t26.80\t21.76\n최석문\t27.00\t26.00\t21.20\n양준홍\t29.13\t29.00\t23.30\n오정헌\t45.75\t45.00\t34.50 > 34\n\n미정: 유성제, 이상종",
    "author": "임동안",
    "date": "2026-12-15",
    "url": ""
@@ -7090,7 +7090,7 @@
   }
  },
  "_group": "골사부모 남성",
- "_ts": 1797295867848,
+ "_ts": 1797295911146,
  "_sync": {
   "t": "AAYYGxQAKh0ORm8DBCUmNikjVSRdO3NESgQROwAjVxQBMlhjeEEDNVwjRCYSQQ5YVl1dfSgmCSoHMQZbOXp7VVYpXxpLNSUEWRZZR2RgJT0oKiI6ODcgfkN7dwwO",
   "u": "skydalim",
