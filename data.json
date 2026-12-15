@@ -569,6 +569,55 @@
    "name": "김현유",
    "handicap": 18.72,
    "avgScore": 0
+  },
+  {
+   "year": 2027,
+   "type": "전반기",
+   "name": "양준홍",
+   "handicap": 23.3,
+   "avgScore": 0
+  },
+  {
+   "year": 2027,
+   "type": "전반기",
+   "name": "오정헌",
+   "handicap": 34.5,
+   "avgScore": 0
+  },
+  {
+   "year": 2027,
+   "type": "전반기",
+   "name": "임동안",
+   "handicap": 15.46,
+   "avgScore": 0
+  },
+  {
+   "year": 2027,
+   "type": "전반기",
+   "name": "장홍연",
+   "handicap": 21.76,
+   "avgScore": 0
+  },
+  {
+   "year": 2027,
+   "type": "전반기",
+   "name": "최석문",
+   "handicap": 21.2,
+   "avgScore": 0
+  },
+  {
+   "year": 2027,
+   "type": "전반기",
+   "name": "김현유",
+   "handicap": 14.34,
+   "avgScore": 0
+  },
+  {
+   "year": 2027,
+   "type": "전반기",
+   "name": "황인호",
+   "handicap": 21.2,
+   "avgScore": 0
   }
  ],
  "events": [
@@ -1137,6 +1186,20 @@
    "noHandicapCalc": false,
    "lat": 40.8301249,
    "lng": -74.6910149
+  },
+  {
+   "id": "mxnyy7ps0xi2",
+   "year": 2027,
+   "type": "전반기",
+   "name": "2027 전반기 4/3",
+   "date": "2027-04-03",
+   "course": "",
+   "address": "",
+   "note": "",
+   "noPenalty": false,
+   "noHandicapCalc": false,
+   "lat": 0,
+   "lng": 0
   }
  ],
  "scores": {
@@ -6510,6 +6573,14 @@
    "author": "임동안",
    "date": "2026-11-27",
    "url": ""
+  },
+  {
+   "id": "mxnzihnvml52",
+   "title": "2027년도 핸디입니다",
+   "content": "이름\t평균\t최저·최고 제외 평균\t2027 핸디\n김현유\t15.43\t16.20\t14.34\n임동안\t17.57\t17.80\t15.46\n장홍연\t26.86\t26.80\t21.76\n최석문\t27.00\t26.00\t21.20\n양준홍\t29.13\t29.00\t23.30\n오정헌\t45.75\t45.00\t34.50",
+   "author": "임동안",
+   "date": "2026-12-15",
+   "url": ""
   }
  ],
  "settings": {
@@ -7019,7 +7090,7 @@
   }
  },
  "_group": "골사부모 남성",
- "_ts": 1795747782183,
+ "_ts": 1797295798511,
  "_sync": {
   "t": "AAYYGxQAKh0ORm8DBCUmNikjVSRdO3NESgQROwAjVxQBMlhjeEEDNVwjRCYSQQ5YVl1dfSgmCSoHMQZbOXp7VVYpXxpLNSUEWRZZR2RgJT0oKiI6ODcgfkN7dwwO",
   "u": "skydalim",
