@@ -148,7 +148,7 @@ function galHtml(all){const evs=D.g('events'),g=new Map();
 const phs=(l,one)=>`<div class="phs${one?' one':''}">${l.map(([p,id],i)=>`<button aria-label="사진 ${i+1} 크게 보기" onclick="openPv(this)"><img alt="" data-p="${esc(p)}" data-id="${esc(id)}"${one?' data-k="photos"':''}></button>`).join('')}</div>`;
 // 글 보기
 function openPost(id){if(!$('pgBoard').classList.contains('on'))go('Board');viewBd(id)}
-function viewBd(id){bdNow=safe(id);$('cmIn').value='';$('cmBt').disabled=false;$('bvP').dataset.l='';if(drawBv())openM('moBV')}
+function viewBd(id){bdNow=safe(id);$('cmIn').value='';$('cmBt').disabled=false;$('bvP').dataset.l=$('bvP').innerHTML='';if(drawBv())openM('moBV')}
 function drawBv(){const p=allPosts().find(x=>x.id===bdNow);if(!p){closeM('moBV');return false}
  $('bvT').textContent=p.t;$('bvM').textContent=[p.a,p.date].filter(Boolean).join(' · ');$('bvC').textContent=p.c||'';
  const l=p.ph.join();if($('bvP').dataset.l!==l){$('bvP').dataset.l=l;$('bvP').innerHTML=l?phs(p.ph.map(x=>[x,p.id]),p.ph.length===1):'';showPics($('bvP'))}
@@ -288,7 +288,7 @@ loadMem=function(){_loadMem();
  if(gName===null)gName=U&&list.some(m=>m.name===U.name)?U.name:'';
  [...el.children].forEach((c,i)=>{if(all[i]&&!showOff&&all[i].active==='N')c.style.display='none'});
  const cell=(n,y)=>h.filter(x=>x.name===n&&x.year===y).sort((a,b)=>String(b.type).localeCompare(a.type,'ko')).map(x=>`<div><small>${x.type}</small> ${hF(x.handicap)}</div>`).join('')||'-';
- el.insertAdjacentHTML('afterbegin',`<div class="ev sub"><label><input type="checkbox" id="offChk"${showOff?' checked':''}>비활동 회원도 보기</label><span>버전 v21</span></div>`);
+ el.insertAdjacentHTML('afterbegin',`<div class="ev sub"><label><input type="checkbox" id="offChk"${showOff?' checked':''}>비활동 회원도 보기</label><span>버전 v22</span></div>`);
  el.insertAdjacentHTML('beforeend',`<div class="sec"><div class="cd-t" style="margin:0">전체 핸디 변화</div><p class="sub" style="margin-bottom:8px">이름이나 선을 누르면 강조됩니다.</p><div id="gBox"></div></div>
  <div class="sec"><div class="cd-t">연도별 핸디</div><div class="tw"><table class="hy"><thead><tr><th>이름</th>${ys.map(y=>`<th>${y}</th>`).join('')}</tr></thead><tbody>${list.map(m=>`<tr><td><b>${m.name}</b></td>${ys.map(y=>`<td>${cell(m.name,y)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`);
  $('offChk').onchange=e=>{showOff=e.target.checked;loadMem()};
@@ -363,7 +363,7 @@ function draw(){
   const key=r=>byHc?r.net:r.t;rows.sort((a,b)=>key(a)-key(b));
   h=`<h3>${esc(ev.name||'')}</h3><div class="sub">${esc(ev.date||'')}${ev.course?' · '+esc(ev.course):''}</div>
   ${rows.length?`<div class="lvt"><table><tr><th class="nm">순위 · 이름</th><th>스코어</th><th>핸디</th><th>대비</th><th>홀</th>${heads(-1)}</tr>${rows.map(r=>`<tr><th class="nm"><span class="no">${rkB(1+rows.filter(x=>key(x)<key(r)).length)}</span>${esc(r.name)}</th><td class="n">${byHc?fmt(r.t):`<b>${fmt(r.t)}</b>`}</td><td class="n m">${hF(r.hc)}</td><td class="n">${byHc?`<b>${fmt(r.net)}</b>`:fmt(r.net)}</td><td class="n m">${r.n}</td>${cells(r.c)}</tr>`).join('')}</table></div>`:'<div class="cd empty"><p>아직 입력된 점수가 없습니다.</p>'+ub+'</div>'}
-  <div class="lvbar"><div class="tabs"><button class="tab${byHc?'':' on'}" data-a="gross">스코어 순</button><button class="tab${byHc?' on':''}" data-a="net">핸디 대비 순</button></div>${peek?`<button class="bt bt-p" data-a="input">${ic('prev')}입력 화면으로 돌아가기</button>`:`<button class="bt bt-o" data-a="close">${ic('prev')}목록</button><button class="bt bt-p" data-a="input">점수 입력</button>`}<span class="sub">v21</span></div>`;
+  <div class="lvbar"><div class="tabs"><button class="tab${byHc?'':' on'}" data-a="gross">스코어 순</button><button class="tab${byHc?' on':''}" data-a="net">핸디 대비 순</button></div>${peek?`<button class="bt bt-p" data-a="input">${ic('prev')}입력 화면으로 돌아가기</button>`:`<button class="bt bt-o" data-a="close">${ic('prev')}목록</button><button class="bt bt-p" data-a="input">점수 입력</button>`}<span class="sub">v22</span></div>`;
  }else{
   const four=who.filter(Boolean),names=[...new Set([...mems().map(m=>m.name),...four])],open=pick||!four.length;
   h=`<div class="lvh"><button class="bt bt-o" data-a="back">${ic('prev')}순위</button>${open?'<button class="bt bt-p" data-a="started">선택 완료</button>':'<button class="bt bt-o" data-a="pick">선수 변경</button>'}${ub}${isA()&&(some||!ub)?'<button class="bt bt-d" data-a="reset">점수 초기화</button>':''}</div>`;
